@@ -66,7 +66,7 @@ This creates a file called `usagestats_full.txt` in your current directory conta
 The raw dump file contains a lot of information in a text format that's hard to analyze. I created a Python script to parse it and extract useful screen time statistics.
 
 **Download the parser:**
-- [parse_usagestats.py](https://github.com/dsgreen/android-usagestats-parser/blob/main/parse_usagestats.py) from the GitHub repository
+- [parse_usagestats.py](https://github.com/dgreen85/android-usagestats-parser/blob/main/parse_usagestats.py) from the GitHub repository
 - Or copy the code from the repository
 
 **Run the parser:**
@@ -194,7 +194,7 @@ Once you have your data exported, you can:
 
 ## Resources
 
-- [GitHub Repository](https://github.com/dsgreen/android-usagestats-parser) - Complete code and documentation
+- [GitHub Repository](https://github.com/dgreen85/android-usagestats-parser) - Complete code and documentation
 - [Android Developer Documentation](https://developer.android.com/tools/releases/platform-tools) - Platform Tools download
 - [ADB Commands Reference](https://developer.android.com/tools/adb) - Official ADB documentation
 
@@ -206,7 +206,7 @@ Found this useful? The code is open source on GitHub. Feel free to:
 - Share your own analysis techniques
 - Report issues
 
-**Star the repository:** [github.com/dsgreen/android-usagestats-parser](https://github.com/dsgreen/android-usagestats-parser)
+**Star the repository:** [github.com/dgreen85/android-usagestats-parser](https://github.com/dgreen85/android-usagestats-parser)
 
 ---
 

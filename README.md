@@ -25,7 +25,7 @@ Android's Digital Wellbeing tracks all your app usage, but Google doesn't provid
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/dsgreen/android-usagestats-parser.git
+git clone https://github.com/dgreen85/android-usagestats-parser.git
 cd android-usagestats-parser
 ```
 
@@ -205,7 +205,7 @@ MIT License - See [LICENSE](LICENSE) file for details
 
 David Green
 - Website: [dsgreen.io](https://dsgreen.io)
-- GitHub: [@dsgreen](https://github.com/dsgreen)
+- GitHub: [@dsgreen](https://github.com/dgreen85)
 
 ## Acknowledgments
 
@@ -216,7 +216,7 @@ David Green
 ## Blog Post
 
 For a detailed walkthrough and explanation, see the blog post:
-[How to Export Your Android Digital Wellbeing Screen Time Data](https://dsgreen.io/blog/android-digital-wellbeing-export)
+[How to Export Your Android Digital Wellbeing Screen Time Data](https://dsgreen.io/insights/android-digital-wellbeing-export)
 
 ---
 

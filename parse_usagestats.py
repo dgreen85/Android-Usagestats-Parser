@@ -16,7 +16,7 @@ Example:
     python parse_usagestats.py usagestats_full.txt --year 2025
 
 Author: David Green
-Repository: https://github.com/dsgreen/android-usagestats-parser
+Repository: https://github.com/dgreen85/android-usagestats-parser
 License: MIT
 """
 
@@ -193,7 +193,7 @@ Examples:
   python parse_usagestats.py usagestats_full.txt --year 2025
   
 For more information, visit:
-https://github.com/dsgreen/android-usagestats-parser
+https://github.com/dgreen86/android-usagestats-parser
         """
     )
     
