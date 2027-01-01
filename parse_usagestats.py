@@ -24,8 +24,6 @@ import re
 import csv
 import sys
 import argparse
-from datetime import datetime
-from collections import defaultdict
 
 
 def parse_time_duration(time_str):
@@ -193,7 +191,7 @@ Examples:
   python parse_usagestats.py usagestats_full.txt --year 2025
   
 For more information, visit:
-https://github.com/dgreen86/android-usagestats-parser
+https://github.com/dgreen85/android-usagestats-parser
         """
     )
     
@@ -233,7 +231,7 @@ https://github.com/dgreen86/android-usagestats-parser
         print("The dump file may be empty or incorrectly formatted.")
         sys.exit(1)
     
-    # Sort by total time used
+    # Sort by total time visible
     sorted_apps = sorted(apps.items(), 
                         key=lambda x: x[1]['total_time_visible_min'], 
                         reverse=True)

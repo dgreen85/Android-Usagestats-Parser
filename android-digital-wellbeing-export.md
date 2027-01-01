@@ -133,7 +133,7 @@ The script provides:
 1. **App-level breakdown** - See exactly how much time you spent in each app
 2. **Total screen time** - Overall usage across all apps
 3. **Last used timestamps** - When you last opened each app
-4. **JSON export** - Raw data you can analyze in Excel, Python, or other tools
+4. **CSV export** - Raw data you can analyze in Excel, Python, or other tools
 
 ## Alternative Method: ADB Backup (Limited Success)
 
@@ -187,7 +187,7 @@ This method gives you the data you need without requiring root access or third-p
 
 Once you have your data exported, you can:
 
-1. Import the JSON file into Excel or Google Sheets for visualization
+1. Import the CSV file into Excel or Google Sheets for visualization
 2. Use Python's pandas library for deeper analysis
 3. Track changes over time by running the export regularly
 4. Compare different time periods to measure progress
